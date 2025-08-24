@@ -1,0 +1,79 @@
+/* Hero Section */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 10%;
+  gap: 30px;
+  background: linear-gradient(135deg, #4a00e0, #8e2de2);
+  color: white;
+  flex-wrap: wrap; /* Added flex-wrap */
+}
+
+.hero-img img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* Armada Section */
+.armada {
+  padding: 80px 10%;
+  text-align: center;
+  background: linear-gradient(135deg, #f3f6fb, #e5e9f7);
+}
+
+.armada-cards {
+  display: flex;
+  flex-wrap: wrap; /* Allow cards to wrap on smaller screens */
+  gap: 25px;
+  justify-content: center;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  padding: 20px;
+  width: 280px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Responsiveness */
+@media screen and (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    padding: 20px 10%;
+  }
+
+  .hero {
+    flex-direction: column;
+    padding: 40px 10%;
+  }
+
+  .hero-text {
+    text-align: center;
+  }
+
+  .hero-img img {
+    width: 100%; /* Ensure responsive image sizing */
+  }
+
+  .armada-cards {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .card {
+    width: 100%; /* Allow cards to stack vertically */
+    max-width: 350px;
+  }
+
+  /* Form Elements */
+  input, select, textarea, button {
+    font-size: 14px;
+  }
+}
